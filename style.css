@@ -1,0 +1,131 @@
+* {
+    margin: 60px;
+}
+body{
+    background-color: rgb(200, 248, 236);
+}
+/* --- Para que todo se vea bien en celulares --- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif; /* o cualquier fuente legible */
+  background-color: #c6f7f3; /* tu color de fondo */
+  text-align: center;
+}
+
+/* --- Título principal --- */
+h1 {
+  font-size: 2.2rem; /* más pequeño para móvil */
+  color: #7b2ff7;
+  line-height: 1.2;
+  margin: 40px 20px 20px;
+}
+
+/* --- Texto de bienvenida --- */
+p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin: 0 25px 40px;
+}
+
+/* --- Ajuste automático para pantallas pequeñas --- */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+}
+
+.menu-icon {
+  font-size: 30px;
+  cursor: pointer;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  color: #333;
+  background-color: #f1f1f1;
+  border-radius: 8px;
+  padding: 5px 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.menu-vtn {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 200px;
+  height: 100%;
+  background-color: rgba(90, 141, 238, 0.95);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;  
+  padding-left: 25px;       
+  transition: left 0.3s ease;
+  z-index: 999;
+}
+
+.menu-vtn a {
+  color: white;
+  text-decoration: none;
+  padding: 4px 0;           
+  margin: 3px 0;            
+  text-align: left;         
+  font-size: 18px;
+  display: flex;            
+  align-items: center;
+  gap: 8px;                 
+  transition: 0.3s;
+}
+
+
+.menu-vtn a::before {
+  content: "•";             
+  color: white;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.menu-vtn a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+}
+
+
+.menu-vtn.active {
+  left: 0; 
+}
+
+h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: blueviolet;
+    font-size: 4em;
+}
+
+
+ h3{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2em;
+ }
+
+ .hero{
+    background-image: url(fondo.jpg) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(red, green, blue, alpha);
+    font-size: 3em;
+    font-family: Arial, Helvetica, sans-serif;
+
+ }

@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(236, 169, 137);
+}
+
+h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(163, 67, 241);
+    font-size: 4em;
+    margin: 40px;
+}
